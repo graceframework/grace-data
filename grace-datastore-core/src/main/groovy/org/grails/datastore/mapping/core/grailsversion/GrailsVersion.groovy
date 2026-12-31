@@ -1,5 +1,5 @@
 /*
- * Copyright 2017-2025 the original author or authors.
+ * Copyright 2017-2026 the original author or authors.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -23,9 +23,11 @@ import org.grails.datastore.mapping.reflect.ClassUtils
 /**
  * A class to represent a version of Grails for comparison
  *
+ * @deprecated since 2024.2.2
  * @author James Kleeh
  * @author Graeme Rocher
  */
+@Deprecated(since = "2024.2.2", forRemoval = true)
 @CompileStatic
 @EqualsAndHashCode(includes = ['versionText'])
 class GrailsVersion implements Comparable<GrailsVersion> {
