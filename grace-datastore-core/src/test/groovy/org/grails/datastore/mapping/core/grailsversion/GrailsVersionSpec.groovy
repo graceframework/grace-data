@@ -1,5 +1,5 @@
 /*
- * Copyright 2017-2025 the original author or authors.
+ * Copyright 2017-2026 the original author or authors.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -22,6 +22,7 @@ import spock.lang.Unroll
 /**
  * Created by jameskleeh on 1/17/17.
  */
+@SuppressWarnings("deprecation")
 class GrailsVersionSpec extends Specification {
 
     @PendingFeature(reason = 'Since there is no dependency on grace-bootstrap at the moment, it is not possible to obtain the current Grails version.')
